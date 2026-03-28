@@ -21,6 +21,14 @@
   ],
   "author": "QuestDAO Team",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cryptoflops/quest-dao-client.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cryptoflops/quest-dao-client/issues"
+  },
+  "homepage": "https://github.com/cryptoflops/quest-dao-client#readme",
   "dependencies": {
     "@stacks/transactions": "^6.15.0",
     "@stacks/network": "^6.17.0"
